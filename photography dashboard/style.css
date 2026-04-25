@@ -1,0 +1,297 @@
+html.body{
+    scroll-behavior: smooth;
+}
+   
+body{
+    background-color:#000000;
+    scroll-behavior: smooth;
+}
+H1{
+
+    padding: 20PX 20PX 20PX 20PX ;
+    margin: 20PX 20PX ;
+    font-size: 70PX;
+    -webkit-text-stroke: 3PX rgba(255, 255,255, 0.3);
+    color: transparent;
+    animation: fadeIn 2s ease-in forwards;
+    
+}
+@keyframes fadeIn{
+    from{opacity: 0;}
+    to{ opacity: 1;}
+    
+}
+p{
+    padding: 60px ;
+}
+NAV{
+     margin: 60PX 60PX 60PX ;
+     word-spacing: 20PX;
+     text-align: right;
+     font-size: 20PX;   
+     text-decoration: none;
+     color: white;
+     padding: 40px 40px;
+}
+SECTION{
+    color: rgb(210, 180, 180);
+}
+span{
+    color:red;
+    display: flex;
+    margin: 30px 20px 20px ;
+    padding: 20px 20px 20px;
+    background-color:rgba(255, 255,255, 0.3);
+    border: 1PX solid black ;
+    border-radius: 15PX;
+    cursor: pointer;    
+    transition: 2s;
+}
+span:hover{
+    background-color: aliceblue;
+    color: black;
+}
+h2{
+    color: rgb(246, 241, 241);
+    transition: 4s;
+}
+.one{
+    display:inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px ;
+    color: aliceblue;
+}
+.two{
+    display:inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px ;
+     color: aliceblue;
+}
+.three{
+    display:inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px ;
+     color: aliceblue;
+}
+.four{
+    display:inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px ;
+     color: aliceblue;
+}
+.five{
+    display:inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px ;
+     color: aliceblue;
+}
+.six{
+    display:inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 40px ;
+     color: aliceblue;
+    
+}
+.group{
+    animation: spin 10s linear infinite ;
+   
+}
+@keyframes spin {
+  to{translate: -10;}
+  from {translate: -90%;}
+}
+.card{
+    color: transparent;
+    -webkit-text-stroke: 1PX white;
+    font-size: 60PX;
+}
+
+.photo1{
+    display: inline;
+    transition: 2s;
+    padding-right: 20px;
+}
+.photo1:hover{
+    filter: grayscale(2);
+}
+.photo2{
+    display: inline;
+    transition: 2s;
+     padding-right: 20px;
+}
+.photo2:hover{
+    filter: grayscale(2);
+}
+.photo3{
+    display: inline;
+    transition: 2s;
+     padding-right: 20px;
+}
+.photo3:hover{
+    filter: grayscale(2);
+}
+.photo4{
+    display: inline;
+    transition: 2s;
+     padding-right: 20px;
+}
+.photo4:hover{
+    filter: grayscale(2);
+}
+.photo5{
+    display: inline;
+    transition: 2s;
+     padding-right: 20px;
+}
+.photo5:hover{
+    filter: grayscale(2);
+}
+.photo6{
+    display: inline;
+     padding-right: 20px;
+    transition: 2s;
+}
+.photo6:hover{
+    filter: grayscale(2);
+}
+.dost{
+ size-adjust: 20px;
+  border-radius: 150px;
+  margin-left: 800px;
+}
+a{
+  transition: 2s;
+  text-decoration: none;
+  color: antiquewhite;
+}
+a:hover{
+    background-color: azure;
+    color:black;
+    border-radius: 15px;
+    padding: 10px 10px;
+}
+.on{
+    text-align: center;
+    color: aliceblue;
+}
+
+.off{
+    text-align: center;
+    color: aliceblue;
+}
+.ready{
+    text-align: center;
+    color: aliceblue;
+}
+.end{
+    text-align: center;
+    color: aliceblue;
+}
+.roll{
+     text-align: center;
+}
+button {
+         color: rgb(16, 16, 15);
+     border-radius: 15px;
+     margin: 20px 20px 20px ;
+     width: 80px;
+     transition: 2s;
+}
+button:hover{
+    color: black;
+    background-color: aqua;
+    border: 1PX solid black;
+}
+.text{
+ text-align: center;
+}
+.reviewer{
+    text-align: right;
+    color: aliceblue;
+    padding: 40px 40px 40px ;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+}
+
+.DASH{
+    display:inline-block;
+    padding: 40px 40px 40px ;
+    margin: 40PX 40PX 40PX ;
+     animation: slide 6s linear infinite ;
+     border: 1PX solid white;
+     border-radius: 10PX;
+     background-color: rgba(255, 255,255, 0.3);
+    animation: fadeIn 5S infinite;
+}
+@keyframes fadeIn{
+    from{opacity: 0;}
+    to{ opacity: 1;}
+}
+.dum{
+    text-align: center;
+    word-spacing: 30px;
+    transition: 2s;
+    transform: scaleX(0.99);
+    color: bisque;
+}
+.dum:hover{
+    transform: scaleX(1);
+    color: black;
+
+}
+.DOOR{
+     display: flex;
+     justify-content: flex-end;
+     margin: 40PX 40PX ;
+     color: aliceblue;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     transition:  2S;
+}
+.DOOR:hover{
+    
+     color: black;
+     margin: 40PX 20PX;
+    
+}
+.form{
+text-align: center;
+
+}
+.ROLLING{
+    border: 1PX solid white;
+    margin: 40PX;
+    border-radius: 15PX;
+}
+.button{
+    text-align: center;
+}
+.dark{
+     color: aliceblue;
+     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+     display: inline;
+     padding: 60px 60px 60px ;
+     border-radius: 15px;
+    transition: all ease-in 1s;
+
+}
+.dark:hover{
+    background-color: white;
+    bottom: 0;
+    color: black;
+    padding: 40px 40px 40px;
+    cursor: pointer;
+    border: 1px solid white;
+    border-radius: 9px;
+    width: 10px;
+    box-shadow: 10px 10px rgba(255, 255,255, 0.3);
+    
+}
+.video{
+    transition: 0.3s;
+    padding: 60px 60px 60px ;
+
+}
+.video:hover{
+    transform: scale(0.99);
+    overflow-y: hidden;
+}
